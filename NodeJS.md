@@ -19,3 +19,5 @@ sudo npm i -g nodemon
 ```
 
 Start any server with `nodemon your_page.js` and it will be kept running.
+
+source: https://www.npmjs.com/package/nodemon
