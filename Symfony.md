@@ -1,0 +1,13 @@
+## 3.4 Setup
+
+### Install PDO drivers
+
+Installing php7.0-mysql should be enough:
+
+`sudo apt-get install php7.0-mysql`
+
+You will then need to ensure the module is enabled:
+
+`sudo phpenmod pdo_mysql`
+
+**source:** https://askubuntu.com/questions/824485/how-to-activate-php7-0-pdo-in-16-04-lts
