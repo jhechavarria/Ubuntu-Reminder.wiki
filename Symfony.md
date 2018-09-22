@@ -11,3 +11,9 @@ You will then need to ensure the module is enabled:
 `sudo phpenmod pdo_mysql`
 
 **source:** https://askubuntu.com/questions/824485/how-to-activate-php7-0-pdo-in-16-04-lts
+
+## Tips
+
+## Generate PDF files
+
+https://ourcodeworld.com/articles/read/799/how-to-create-a-pdf-from-html-in-symfony-4-using-dompdf
