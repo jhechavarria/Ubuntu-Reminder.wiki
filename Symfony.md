@@ -16,4 +16,4 @@ You will then need to ensure the module is enabled:
 
 ## Generate PDF files
 
-https://ourcodeworld.com/articles/read/799/how-to-create-a-pdf-from-html-in-symfony-4-using-dompdf
+https://github.com/dompdf/dompdf
