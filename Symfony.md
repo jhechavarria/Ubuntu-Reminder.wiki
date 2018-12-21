@@ -1,5 +1,9 @@
 ## 3.4 Setup
 
+### Requirements
+
+sudo apt-get install php-xml php-curl
+
 ### Install PDO drivers
 
 Installing php7.0-mysql should be enough:
