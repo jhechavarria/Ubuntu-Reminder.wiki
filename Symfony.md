@@ -6,7 +6,7 @@ sudo apt-get install php-xml php-curl
 
 ### Install PDO drivers
 
-Installing php7.0-mysql should be enough:
+Installing php-mysql should be enough:
 
 `sudo apt-get install php7.0-mysql`
 
