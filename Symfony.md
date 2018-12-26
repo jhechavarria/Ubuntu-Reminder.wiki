@@ -8,7 +8,7 @@ sudo apt-get install php-xml php-curl
 
 Installing php-mysql should be enough:
 
-`sudo apt-get install php7.0-mysql`
+`sudo apt-get install php-mysql`
 
 You will then need to ensure the module is enabled:
 
