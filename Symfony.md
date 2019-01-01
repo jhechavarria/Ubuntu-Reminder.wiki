@@ -1,8 +1,12 @@
 ## 4.X Setup
 
-### Requirements
+### symfony/skeleton Requirements
 
 sudo apt-get install php-xml php-curl
+
+### symfony/website-skeleton Requirements
+
+sudo apt-get install php-mbstring php-zip
 
 ### Install PDO drivers
 
