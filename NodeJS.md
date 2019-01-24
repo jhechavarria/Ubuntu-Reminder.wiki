@@ -22,6 +22,19 @@ Start any server with `nodemon your_page.js` and it will be kept running.
 
 source: https://www.npmjs.com/package/nodemon
 
+## Dockerfile errors
+
+When calling `npm install` in Dockerfiles, you can have these errors.
+
+```
+npm WARN optional Skipping failed optional dependency /nodemon/chokidar/fsevents:
+npm WARN notsup Not compatible with your operating system or architecture: fsevents@1.2.7
+```
+
+To solve them, add the `--no-optional` flag to install commands
+
+source: https://stackoverflow.com/questions/40027688/failed-optional-dependency-chokidar-fsevents
+
 ## Discord.js
 
 ### Track any reaction
