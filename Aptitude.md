@@ -17,3 +17,16 @@ and clean the cache
 shareimprove this answer
 
 source: https://askubuntu.com/questions/118749/package-system-is-broken-how-to-fix-it
+
+### Package in a very bad state
+
+Your package cannot be reinstalled or removed
+
+```
+sudo mv /var/lib/dpkg/info/<packagename>.* /tmp/
+sudo dpkg --remove --force-remove-reinstreq <packagename>
+sudo apt-get remove <packagename>
+sudo apt-get autoremove && sudo apt-get autoclean
+```
+
+source: https://askubuntu.com/questions/148715/how-to-fix-package-is-in-a-very-bad-inconsistent-state-error
