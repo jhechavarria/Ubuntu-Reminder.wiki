@@ -40,7 +40,9 @@ Launch this command: `curl -sS https://getcomposer.org/installer | sudo php -- -
 
 source: https://github.com/composer/composer/issues/5510#issuecomment-390588962
 
-#### Configure symfony with MySQL 8.0
+## Troubleshooting
+
+### Configure symfony with MySQL 8.0
 
 Unable to connect to MySQL through new authentication system
 
