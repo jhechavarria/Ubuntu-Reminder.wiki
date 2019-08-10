@@ -39,3 +39,15 @@ If you face that kind of error: PHP Warning:  require(Composer/autoload.php): fa
 Launch this command: `curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/bin --filename=composer`
 
 source: https://github.com/composer/composer/issues/5510#issuecomment-390588962
+
+#### Configure symfony with MySQL 8.0
+
+Unable to connect to MySQL through new authentication system
+
+Error: The server requested authentication method unknown to the client
+Solution:
+Through MySQL  execute the following command:
+
+`ALTER USER 'mysqlUsername'@'localhost' IDENTIFIED WITH mysql_native_password BY 'mysqlUsernamePassword';`
+
+source: https://stackoverflow.com/questions/51489616/how-to-configure-doctrine-symfony-4-to-connect-with-mysql-8-0
