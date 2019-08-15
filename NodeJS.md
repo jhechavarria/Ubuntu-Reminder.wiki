@@ -35,6 +35,16 @@ To solve them, add the `--no-optional` flag to install commands
 
 source: https://stackoverflow.com/questions/40027688/failed-optional-dependency-chokidar-fsevents
 
+## Use NPM without `sudo`
+
+Once ~/.npm directory exists, execute:
+
+```
+sudo chown -R $(whoami) ~/.npm
+```
+
+source: https://stackoverflow.com/questions/16151018/npm-throws-error-without-sudo
+
 ## Discord.js
 
 ### Track any reaction
